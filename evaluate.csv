@@ -1,0 +1,75 @@
+index,user_input,Faithfulness,ResponseRelevancy,LLMContextRecall,LLMContextPrecisionWithoutReference
+0,Thành cổ Hoàng Đế có mấy vòng thành?,0.4285714285714285,0.721616354593419,0.0,0.0
+1,Chu vi của thành ngoại trong thành Hoàng Đế khoảng bao nhiêu mét?,0.0,0.0,1.0,0.04545454545
+2,Tên gọi chính thức Thành Hoàng Đế được dùng từ năm nào?,0.3333333333333333,0.5371319703659229,1.0,0.0476190476142857
+3,Tử Cấm Thành có chu vi khoảng bao nhiêu mét?,1.0,0.1005472754435904,1.0,0.1249999999875
+4,Việt Minh đã làm gì để kêu gọi quần chúng đấu tranh?,0.9090909090909092,0.4125912751003541,1.0,0.053593066749175
+5,Việt Nam Giải phóng quân được thành lập vào ngày tháng năm nào?,0.1,0.0,1.0,0.699999999965
+6,Lễ thành lập Việt Nam Giải phóng quân được tổ chức ở đâu?,0.3,0.4000142144998325,1.0,0.4499999999775
+7,Tên gọi Đại Việt bắt đầu được đặt ra từ triều đại nào?,0.1666666666666666,0.3894792385529107,1.0,0.1834676434639741
+8,Năm nào Lý Thần Tông lên ngôi?,0.4285714285714285,0.4352015767952988,1.0,0.4206349206208994
+9,Vua Lý Nhân Tông đã làm gì vào năm 1076 sau khi lập Văn miếu Quốc tử giám?,0.875,0.2300509187650322,0.0,0.1092764591180178
+11,Tuyên Quang được coi là gì?,1.0,0.653239556237906,0.0,0.0
+13,Đại tướng nào thay mặt Quân ủy Trung ương công bố quyết định thành lập Bộ Tư lệnh Mặt trận Tây Nguyên?,0.6666666666666666,0.3846636828224429,1.0,0.3888888888759259
+14,Các mỏ than chính tập trung ở khu vực nào?,0.7,0.2182232007366075,0.0,0.4874999999878125
+15,Lý Công Uẩn lên ngôi trong hoàn cảnh nào?,0.0,0.958127082292175,0.0,0.1111111110999999
+16,Lý Công Uẩn lên ngôi năm nào?,1.0,0.464343216719046,0.0,0.1464646464573232
+18,"Trước khi Lý Công Uẩn lên ngôi, chùa Tiêu Sơn còn được gọi là gì?",0.3333333333333333,0.0,0.0,0.49999999995
+20,Quê nội của Lý Thái Tổ theo nghiên cứu của Nguyễn Quang Ngọc thuộc làng nào?,0.6666666666666666,0.470550233054527,0.0,0.0476190476142857
+21,Quê ngoại của Lý Thái Tổ thuộc xã nào?,0.6666666666666666,0.4696657343935441,0.0,0.0588235294058823
+30,Hội Chấn Hoa hưng Á do ai làm Hội trưởng?,0.8571428571428571,0.0,0.0,0.3333333333
+33,Hội Việt Nam Quang Phục đã làm gì để có tiền hoạt động?,0.84,0.5593879915306531,0.0,0.9999999999
+34,Phan Bội Châu đã làm gì để tăng sự gắn bó giữa cách mạng hai nước?,0.25,0.0,0.0,0.9999999999
+36,Ông Đường Quý Tiên giữ chức vụ gì trong Hội Chấn Hoa hưng Á?,0.0,0.4973972933235163,0.0,0.9999999999
+39,Hội Việt Nam Quang Phục có hoạt động thuận lợi là nhờ yếu tố nào?,0.0,0.8955076414026489,0.0,0.9999999999
+42,Chính quyền thực dân Pháp đã làm gì để đàn áp phong trào yêu nước?,0.8333333333333334,0.0308670038590803,1.0,0.8333333332916666
+44,Hội Việt Nam Quang Phục muốn dùng biện pháp gì để kích động lòng yêu nước?,0.0,0.7500776879245343,1.0,0.49999999995
+48,Kế hoạch ám sát của Hội Việt Nam Quang Phục năm 1912 có thành công không?,0.6,0.0,1.0,0.0
+52,Nguyễn Khắc Cần mang theo gì để hỗ trợ Phạm Văn Tráng?,0.0,0.7080938068048348,0.0,0.3333333333
+57,Vụ ném tạc đạn vào Khách sạn Hà Nội đã gây ra hậu quả gì?,0.8571428571428571,0.0,0.0,0.8333333332916666
+59,Mùa nào thích hợp nhất để tham quan rừng tràm Trà Sư?,0.7142857142857143,0.9053636821155554,1.0,0.0812475633501182
+60,Người dân quanh rừng tràm Trà Sư có nghề thủ công nào?,0.8,0.0,1.0,0.039999999996
+61,Lễ hội miếu Bà Chúa Xứ diễn ra từ ngày nào đến ngày nào âm lịch?,0.5714285714285714,0.8295293121450241,1.0,0.3333333333
+62,Miếu Bà Chúa Xứ nằm dưới chân núi nào?,1.0,0.5129939356298095,1.0,0.2222222222148148
+63,Lễ tắm Bà diễn ra vào thời điểm nào?,0.8,0.0,1.0,0.5833333333041666
+64,"Trong lễ Túc Yết, lễ vật có con vật gì?",0.8,0.2456875897483807,1.0,0.49999999995
+65,"Trong lễ xây chầu, ông chánh bái cầm nhành cây gì?",0.1666666666666666,0.0,1.0,0.9999999999
+66,Núi Cấm còn có tên gọi khác là gì?,0.4285714285714285,0.0,1.0,0.0969191919172535
+67,Núi Cấm thuộc cụm núi nào?,0.5,0.0,0.0,0.0670329670296153
+68,Núi Cấm cao bao nhiêu mét?,1.0,0.4736967115797444,1.0,0.02222222222
+69,Tượng Phật Di Lặc ở núi Cấm cao bao nhiêu mét?,0.7,0.0,1.0,0.02222222222
+71,Đình Thổ Hà thờ vị thần nào?,1.0,0.4911551244224388,1.0,0.1421568627379902
+72,Đình Thổ Hà được khởi dựng vào năm nào?,0.5,0.9415223528422728,1.0,0.37499999998125
+73,Đại đình Thổ Hà có bao nhiêu chiếc cột?,1.0,0.4745626914467529,1.0,0.99999999995
+74,Đình Thổ Hà nằm ở tỉnh nào?,0.5,0.5286169879586025,1.0,0.3832298695379943
+75,Trước đình Thổ Hà có dòng sông nào?,0.0,0.2033901289073674,0.0,0.0526315789421052
+76,Chùa Vĩnh Nghiêm nằm ở tỉnh nào?,0.5,0.4502444048553733,1.0,0.1038552337280065
+78,Chùa Vĩnh Nghiêm được xây dựng vào thế kỷ nào?,1.0,0.8330660369678479,1.0,0.070958646614176
+79,Vị trụ trì đầu tiên của chùa Vĩnh Nghiêm là ai?,0.5,0.4611850336433545,1.0,0.0243902439
+80,Trong chùa Vĩnh Nghiêm có lưu giữ kho mộc bản gồm bao nhiêu đầu sách?,1.0,0.3057400628808432,1.0,0.0263157894710526
+81,Vườn quốc gia Ba Bể nằm ở tỉnh nào?,1.0,0.1338474799618763,1.0,0.2113367412270814
+82,Diện tích của vườn quốc gia Ba Bể là bao nhiêu ha?,1.0,0.1198696268285816,1.0,0.0212765957425531
+83,Hồ Ba Bể có diện tích mặt nước khoảng bao nhiêu ha?,0.0,0.2939735298619362,1.0,0.031249999996875
+84,Vườn quốc gia Ba Bể có bao nhiêu loài thú?,1.0,0.0902130958334311,1.0,0.0542328042300925
+85,Vườn quốc gia Ba Bể có bao nhiêu loài thực vật?,1.0,0.6126934173799059,0.0,0.0314716312041001
+86,Khu nhà Công tử Bạc Liêu được xây dựng vào năm nào?,1.0,0.6629393828375317,1.0,0.99999999995
+88,Tên thật của Công tử Bạc Liêu là gì?,0.3333333333333333,0.0,1.0,0.19999999998
+89,Khu nhà Công tử Bạc Liêu có bao nhiêu tầng?,1.0,0.3333080449270904,1.0,0.9999999999
+90,Phòng của công tử Trần Trinh Huy được trang bị những gì?,1.0,0.4462855420933029,1.0,0.249999999975
+91,Thành cổ Hoàng Đế nằm ở tỉnh nào?,0.5,0.6677911464870712,1.0,0.2428571428449999
+92,Văn Miếu - Quốc Tử Giám được xây dựng vào năm nào?,0.875,0.5409289328627024,1.0,0.0526315789421052
+93,Ai là học trò đầu tiên của Quốc Tử Giám?,1.0,0.5672108589218819,1.0,0.16666666665
+94,"Năm 1076, vua nào lập Quốc Tử Giám bên cạnh Văn Miếu?",1.0,0.0,1.0,0.1347402597357684
+95,Khuê Văn Các được dựng vào năm nào?,0.5,0.9999999999999308,1.0,0.5833333333041666
+96,Giếng Thiên Quang có hình gì?,0.1428571428571428,0.0,1.0,0.3333333333
+97,Văn Miếu - Quốc Tử Giám có bao nhiêu tấm bia Tiến sĩ?,1.0,0.462533586160575,1.0,0.32499999998375
+98,Tòa Đại bái có bao nhiêu gian?,0.75,0.0,1.0,0.9999999999
+99,Gian chính giữa điện Đại Thành thờ ai?,1.0,0.0,1.0,0.9999999999
+100,Nhà Thái học được khởi dựng lại vào năm nào?,0.3333333333333333,0.5195182836381776,1.0,0.9999999999
+101,Những vị vua nào được thờ tại Hậu đường của Văn Miếu?,0.4285714285714285,0.1114942061883265,0.0,0.0238095238071428
+102,Rừng tràm Trà Sư nằm ở tỉnh nào?,1.0,0.6686935997698255,1.0,0.2015567765517376
+103,Diện tích của rừng tràm Trà Sư khoảng bao nhiêu ha?,0.6,0.2525543070635477,1.0,0.0384615384576923
+104,Rừng tràm Trà Sư có bao nhiêu loài chim?,0.8571428571428571,0.3319301720785519,1.0,0.0562678062649928
+105,Có bao nhiêu loài thực vật ở rừng tràm Trà Sư?,0.8,0.7196522934964976,1.0,0.039999999996
+107,Hai loài chim quý hiếm nào ở Trà Sư được ghi vào Sách Đỏ Việt Nam?,1.0,0.3368349502822467,1.0,0.0370370370333333
+108,Loài thú quý hiếm nào ở rừng tràm Trà Sư cũng được ghi vào Sách Đỏ?,0.5,0.1549167649132053,1.0,0.0
